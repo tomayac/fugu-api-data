@@ -1,6 +1,6 @@
 {
   "name": "fugu-api-data",
-  "version": "1.25.2",
+  "version": "1.25.3",
   "description": "Data about Project Fugu 🐡 APIs.",
   "main": "index.js",
   "scripts": {
