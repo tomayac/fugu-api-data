@@ -1,6 +1,6 @@
 {
   "name": "fugu-api-data",
-  "version": "1.25.1",
+  "version": "1.25.2",
   "description": "Data about Project Fugu 🐡 APIs.",
   "main": "index.js",
   "scripts": {
@@ -24,6 +24,6 @@
   "homepage": "https://github.com/tomayac/fugu-api-data#readme",
   "devDependencies": {
     "node-fetch": "^3.3.2",
-    "prettier": "^3.7.4"
+    "prettier": "^3.10.1"
   }
 }
